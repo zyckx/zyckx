@@ -8,6 +8,12 @@ I build tools for agricultural imaging and embedded systems. My projects range f
 - **[unibest #256](https://github.com/skiyee/unibest/pull/256)** · Updated the HTTP interceptor to read the current access token from the shared token store.
 - **[J-Blog #23](https://github.com/AidenLsz/J-Blog/pull/23) and [#60](https://github.com/AidenLsz/J-Blog/pull/60)** · Added scroll-based article loading and fixed navigation colors when switching themes.
 
+<p align="center">
+  <img src="https://github-readme-stats-one-bice.vercel.app/api?username=zyckx&amp;count_private=true&amp;bg_color=0c302d&amp;title_color=fff3d8&amp;text_color=d3eedc&amp;icon_color=ff9464&amp;ring_color=cced86&amp;hide_border=true&amp;border_radius=10&amp;show_icons=true&amp;include_all_commits=true&amp;role=OWNER,ORGANIZATION_MEMBER,COLLABORATOR&amp;card_width=440&amp;custom_title=GitHub%20activity" width="420" alt="GitHub activity for zyckx, including stars, commits, pull requests, issues and contributions" />
+  &nbsp;
+  <img src="https://github-readme-stats-one-bice.vercel.app/api/top-langs/?username=zyckx&amp;layout=compact&amp;langs_count=8&amp;bg_color=0c302d&amp;title_color=fff3d8&amp;text_color=d3eedc&amp;icon_color=ff9464&amp;ring_color=cced86&amp;hide_border=true&amp;border_radius=10&amp;role=OWNER,ORGANIZATION_MEMBER&amp;card_width=364&amp;custom_title=Top%20languages" width="406" alt="Top eight programming languages by repository code size" />
+</p>
+
 ## Serial tools & embedded systems
 
 **[SkyPort · my UI branch](https://github.com/zyckx/SkyPort/compare/master...ui)**<br>
